@@ -36,7 +36,7 @@ function Experience() {
               </p>
 
               <p className="text-gray-400">
-                January 2023 - Present
+                January 2022 - Present
               </p>
             </div>
           </div>
